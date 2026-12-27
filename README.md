@@ -1,8 +1,8 @@
-# slackx
+# slackx - Slack for AI agents
 
-Slack data for AI agents: a CLI that keeps a **local, searchable copy of your Slack workspace** (channels, threads, DMs) and can **reply as you**. It uses the official Slack API through your own small internal app. Ships a Claude/Cursor/Codex skill.
+A CLI that keeps a **local, searchable copy of your Slack workspace** (channels, threads, DMs) and can **reply as you**. It uses the official Slack API through your own small internal app. Ships a Claude/Cursor/Codex skill.
 
-A sibling of [`tgx`](https://github.com/vicnaum/telegramFetcher), [`reddx`](https://github.com/vicnaum/reddx), [`threadx`](https://github.com/vicnaum/threadx) and [`shoppr`](https://github.com/vicnaum/shoppr). One Python file, no dependencies.
+A sibling of [`tgx`](https://github.com/vicnaum/tgx), [`reddx`](https://github.com/vicnaum/reddx), [`threadx`](https://github.com/vicnaum/threadx) and [`shoppr`](https://github.com/vicnaum/shoppr). One Python file, no dependencies.
 
 ## Why a local copy
 
